@@ -1,0 +1,2 @@
+Welcome to the DC-10-modified-edition wiki!
+This DC 10 names to fight a modified version of the original which forks an older version of FlightGear the original required flight year 2024 this one requires FlightGear 2020. It is the exact same version with just one line and it's XML changed meaning that it delivers the full package.
